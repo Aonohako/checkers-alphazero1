@@ -1,0 +1,20 @@
+# Checkers AlphaZero Dependencies
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Scientific Computing
+numpy>=1.24.0
+
+# Optional: Deep Learning (for full AlphaZero training)
+# Uncomment the line below matching your system:
+# torch>=2.0.0  # CPU only
+# torch>=2.0.0+cu118  # CUDA 11.8
+# torch>=2.0.0+cu121  # CUDA 12.1
+
+# For Windows, install PyTorch via:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+# Or for CUDA:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
